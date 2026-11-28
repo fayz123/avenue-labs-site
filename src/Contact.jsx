@@ -352,7 +352,8 @@ function ContactForm() {
                   <option value="New Project">New Project</option>
                   <option value="Enterprise AI Architecture">Enterprise AI Architecture</option>
                   <option value="Legacy Modernization">Legacy Modernization</option>
-                  <option value="Claude API Integration">Claude API Integration</option>
+                  <option value="AI Agents & LLM Integration">AI Agents &amp; LLM Integration</option>
+                  <option value="Computer Vision">Computer Vision</option>
                   <option value="General Inquiry">General Inquiry</option>
                 </select>
               </div>

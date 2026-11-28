@@ -128,7 +128,7 @@ function Hero() {
         padding: '7rem 2rem',
         position: 'relative', zIndex: 1,
       }}>
-        <SectionLabel dark>Claude-Native Enterprise Architecture</SectionLabel>
+        <SectionLabel dark>Applied AI Engineering · Toronto</SectionLabel>
 
         <h1 style={{
           color: WHITE,
@@ -160,10 +160,10 @@ function Hero() {
           maxWidth: 620,
           margin: '0 0 2.75rem',
         }}>
-          Avenue Labs is a boutique AI consultancy that helps enterprises
-          move beyond proof-of-concept. We design, deploy, and modernize
-          systems around Claude — so your organization ships intelligent
-          products with confidence, security, and scale.
+          Avenue Labs is a boutique AI engineering firm that helps companies
+          move beyond proof-of-concept. We design, build, and deploy AI agents,
+          retrieval, and computer-vision systems on the models that fit your
+          data, security, and budget — and we measure them before they ship.
         </p>
 
         <Link
@@ -207,21 +207,21 @@ const pillars = [
     id: '01',
     phase: 'Architect',
     sub: 'Design',
-    body: 'We map your enterprise context, data flows, and risk surface — then design a Claude-native architecture that fits your infrastructure, compliance posture, and product roadmap.',
-    bullets: ['System & prompt architecture', 'Data classification & privacy boundaries', 'Cost & latency modeling'],
+    body: 'We map your enterprise context, data flows, and risk surface — then design an architecture and model strategy that fit your infrastructure, compliance posture, and product roadmap.',
+    bullets: ['System, agent & prompt architecture', 'Model selection & data privacy boundaries', 'Cost & latency modeling'],
   },
   {
     id: '02',
     phase: 'Implement',
     sub: 'Deployment',
     body: 'From API integration to full-stack feature delivery, we write production-grade code and run the rollout — bringing your AI system live with observability built in from day one.',
-    bullets: ['Claude API & Anthropic SDK integration', 'Evaluation frameworks & red-teaming', 'CI/CD pipelines & monitoring'],
+    bullets: ['LLM, retrieval & vision integration', 'Evaluation frameworks & red-teaming', 'CI/CD pipelines & monitoring'],
   },
   {
     id: '03',
     phase: 'Modernize',
     sub: 'Legacy Code',
-    body: 'We audit and migrate aging codebases — replacing brittle rule-based logic and legacy ML pipelines with robust, maintainable Claude-powered solutions.',
+    body: 'We audit and migrate aging codebases — replacing brittle rule-based logic and legacy ML pipelines with robust, maintainable AI-assisted systems.',
     bullets: ['Legacy system audits & dependency mapping', 'Incremental migration strategies', 'Regression testing & human-in-the-loop safeguards'],
   },
 ]
@@ -324,91 +324,38 @@ function Methodology() {
   )
 }
 
-// ─── Divider band ─────────────────────────────────────────────────────────────
-function StatBand() {
-  const stats = [
-    { value: 'Claude-Native', label: 'Model Strategy' },
-    { value: 'Enterprise', label: 'Grade Security' },
-    { value: 'Full-Stack', label: 'AI Delivery' },
-    { value: 'Zero', label: 'Unnecessary Bloat' },
-  ]
-  return (
-    <section style={{
-      background: NAVY,
-      padding: '3.5rem 2rem',
-      borderTop: `1px solid rgba(34,211,238,0.15)`,
-      borderBottom: `1px solid rgba(34,211,238,0.15)`,
-    }}>
-      <div style={{
-        maxWidth: 1200, margin: '0 auto',
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))',
-        gap: '2rem',
-        textAlign: 'center',
-      }}>
-        {stats.map((s) => (
-          <div key={s.label}>
-            <div style={{
-              color: CYAN, fontSize: '1.35rem', fontWeight: 700,
-              letterSpacing: '-0.01em', marginBottom: '0.3rem',
-            }}>
-              {s.value}
-            </div>
-            <div style={{
-              color: MUTED, fontSize: '0.7rem',
-              fontFamily: 'JetBrains Mono, monospace',
-              letterSpacing: '0.15em', textTransform: 'uppercase',
-            }}>
-              {s.label}
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-  )
-}
-
-// ─── Claude Education ─────────────────────────────────────────────────────────
-const claudeCards = [
+// ─── Selected work ───────────────────────────────────────────────────────────
+const caseStudies = [
   {
     id: '01',
-    title: 'What is Claude?',
-    body: 'Claude is a family of AI models built by Anthropic — one of the world\'s leading AI safety companies. Unlike general-purpose chatbots, Claude is designed for nuanced reasoning, long-form analysis, and reliable behaviour in high-stakes enterprise environments.',
+    sector: 'Device refurbishment · Operations',
+    title: 'Replacing a legacy ERP with an audited, multi-tenant platform',
+    body: 'A reverse-logistics business ran on a legacy system of 722 stored procedures. We are rebuilding it as a multi-tenant platform with row-level security, role-based access, MFA and an append-only audit trail, and added a plain-English analytics assistant that turns management questions into SQL over a reporting table refreshed every hour.',
+    tags: ['Python / Django', 'PostgreSQL', 'React', 'Text-to-SQL', '1,200+ automated tests'],
   },
   {
     id: '02',
-    title: 'The Model Family',
-    body: 'Claude ships in three tiers: Opus for frontier-level reasoning on complex tasks, Sonnet for the best balance of capability and speed, and Haiku for lightweight, high-volume use cases. Each tier is accessible via the same API — you choose the right tool for each job.',
+    sector: 'Sports tech · Computer vision',
+    title: 'On-device vision with evaluation you can defend',
+    body: 'For a pre-launch sports app, we lead the computer-vision workstream: court-landmark and ball-tracking models exported to Core ML, held-out evaluation with confidence intervals, an ask-when-unsure step for low-confidence calls, and an internal platform that takes footage from labelling to an approved model release.',
+    tags: ['PyTorch', 'Core ML', 'FastAPI', 'CVAT', 'MLflow'],
   },
   {
     id: '03',
-    title: 'Why It Performs Differently',
-    body: 'Claude is trained with Constitutional AI — a framework where the model\'s values are shaped by a set of explicit principles, not just human feedback alone. This makes Claude more consistent, less prone to manipulation, and significantly easier to trust in production.',
-  },
-  {
-    id: '04',
-    title: 'Built for Long Context',
-    body: 'Claude supports up to 200,000 tokens of context — roughly 500 pages of text in a single request. This unlocks use cases that other models simply can\'t handle: full codebase analysis, large document review, and multi-turn workflows with deep memory.',
-  },
-  {
-    id: '05',
-    title: 'Tool Use & Agents',
-    body: 'Claude can call external tools, query databases, browse internal systems, and chain multi-step actions autonomously. This is the foundation for real AI agents — systems that don\'t just respond, but act on your behalf inside your existing infrastructure.',
-  },
-  {
-    id: '06',
-    title: 'Enterprise API',
-    body: 'The Anthropic API provides prompt caching (dramatically reducing cost on repeated context), batch processing for high-volume workloads, and fine-grained usage controls for compliance. It is the same API Avenue Labs uses in every engagement.',
+    sector: 'Travel · Consumer AI',
+    title: 'From a shared video to a planned trip',
+    body: 'For an AI travel startup, we build on the LLM pipeline that turns the Instagram and TikTok videos people share into structured bucket lists and AI-planned itineraries, across a Flask API, web and iOS apps. Top 3 at CodeLaunch 2026.',
+    tags: ['LLM pipelines', 'Flask', 'Next.js', 'SwiftUI'],
   },
 ]
 
-function ClaudeEducation() {
+function SelectedWork() {
   return (
-    <section style={{ background: SLATE, padding: '7rem 2rem' }}>
+    <section id="work" style={{ background: SLATE, padding: '7rem 2rem' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto' }}>
 
         <div style={{ marginBottom: '4.5rem', maxWidth: 640 }}>
-          <SectionLabel>Claude Explained</SectionLabel>
+          <SectionLabel>Selected Work</SectionLabel>
           <h2 style={{
             color: NAVY,
             fontSize: 'clamp(1.9rem, 3.5vw, 2.8rem)',
@@ -416,62 +363,125 @@ function ClaudeEducation() {
             margin: 0,
             letterSpacing: '-0.02em',
           }}>
-            What You Should Know{' '}
-            <strong style={{ fontWeight: 700 }}>Before You Build</strong>
+            Systems in <strong style={{ fontWeight: 700 }}>Production</strong>
           </h2>
           <hr style={rule} />
           <p style={{ color: BODY, fontSize: '0.95rem', lineHeight: 1.8, margin: 0 }}>
-            Claude is not just another language model. Understanding how it works —
-            and how it differs — is the first step to using it well in production.
+            A few recent engagements. Client names are withheld; the details are real.
           </p>
         </div>
 
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-          gap: '1px',
-          background: 'rgba(26,54,93,0.07)',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+          gap: '1.5rem',
         }}>
-          {claudeCards.map((c) => (
-            <div key={c.id} style={{
+          {caseStudies.map((c) => (
+            <article key={c.id} style={{
               background: WHITE,
               padding: '2.25rem',
-              transition: 'background 0.2s',
-            }}
-              onMouseEnter={e => e.currentTarget.style.background = '#F8FAFC'}
-              onMouseLeave={e => e.currentTarget.style.background = WHITE}
-            >
+              borderTop: `3px solid ${CYAN}`,
+              display: 'flex',
+              flexDirection: 'column',
+            }}>
               <div style={{
                 fontFamily: 'JetBrains Mono, monospace',
-                fontSize: '0.65rem',
-                fontWeight: 700,
+                fontSize: '0.62rem',
+                letterSpacing: '0.18em',
+                textTransform: 'uppercase',
                 color: CYAN_D,
-                letterSpacing: '0.08em',
-                marginBottom: '0.85rem',
+                marginBottom: '0.9rem',
               }}>
-                {c.id}
+                {c.id} — {c.sector}
               </div>
               <h3 style={{
                 color: NAVY,
-                fontSize: '1.05rem',
+                fontSize: '1.2rem',
                 fontWeight: 700,
-                margin: '0 0 0.7rem',
+                lineHeight: 1.35,
+                margin: '0 0 0.9rem',
                 letterSpacing: '-0.01em',
               }}>
                 {c.title}
               </h3>
-              <p style={{
-                color: BODY,
-                fontSize: '0.875rem',
-                lineHeight: 1.85,
-                margin: 0,
-              }}>
+              <p style={{ color: BODY, fontSize: '0.875rem', lineHeight: 1.85, margin: '0 0 1.5rem', flexGrow: 1 }}>
                 {c.body}
               </p>
-            </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
+                {c.tags.map((t) => (
+                  <span key={t} style={{
+                    fontFamily: 'JetBrains Mono, monospace',
+                    fontSize: '0.62rem',
+                    letterSpacing: '0.06em',
+                    color: NAVY,
+                    background: 'rgba(8,145,178,0.08)',
+                    border: '1px solid rgba(8,145,178,0.2)',
+                    padding: '0.25rem 0.55rem',
+                  }}>
+                    {t}
+                  </span>
+                ))}
+              </div>
+            </article>
           ))}
         </div>
+      </div>
+    </section>
+  )
+}
 
+// ─── Founder ─────────────────────────────────────────────────────────────────
+function Founder() {
+  return (
+    <section id="about" style={{ background: WHITE, padding: '7rem 2rem' }}>
+      <div style={{
+        maxWidth: 1200, margin: '0 auto',
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+        gap: '3rem',
+        alignItems: 'start',
+      }}>
+        <div>
+          <SectionLabel>Who You Work With</SectionLabel>
+          <h2 style={{
+            color: NAVY,
+            fontSize: 'clamp(1.9rem, 3.5vw, 2.8rem)',
+            fontWeight: 300,
+            margin: 0,
+            letterSpacing: '-0.02em',
+          }}>
+            <strong style={{ fontWeight: 700 }}>Fayzeen Ali</strong>, Founder
+          </h2>
+          <hr style={rule} />
+        </div>
+        <div>
+          <p style={{ color: BODY, fontSize: '0.98rem', lineHeight: 1.85, margin: '0 0 1.25rem' }}>
+            Fayzeen is a solution architect and engineer with ten years across enterprise
+            consulting and in-house IT. He designs and ships production AI himself: agents
+            with deterministic tool actions, retrieval, evaluation pipelines and computer vision.
+          </p>
+          <p style={{ color: BODY, fontSize: '0.98rem', lineHeight: 1.85, margin: '0 0 1.75rem' }}>
+            Every engagement is senior and hands-on, from the first discovery workshop to
+            go-live, with success criteria agreed up front and measured before anything ships.
+            Based in Toronto.
+          </p>
+          <a
+            href="https://www.linkedin.com/in/fayzeenali"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              fontFamily: 'JetBrains Mono, monospace',
+              fontSize: '0.78rem',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: CYAN_D,
+              textDecoration: 'none',
+              fontWeight: 700,
+            }}
+          >
+            Connect on LinkedIn →
+          </a>
+        </div>
       </div>
     </section>
   )
@@ -492,7 +502,7 @@ function Horizon() {
     },
     {
       icon: '◉',
-      title: 'Constitutional Architecture',
+      title: 'Policy-Aware Agent Governance',
       body: 'System-level governance layers that encode organizational policy directly into the model context — moving beyond prompt-level guardrails.',
     },
   ]
@@ -535,7 +545,7 @@ function Horizon() {
           <hr style={{ ...rule, margin: '1.25rem 0' }} />
           <p style={{ color: MUTED, fontSize: '0.92rem', lineHeight: 1.85, margin: 0 }}>
             Beyond today's engagements, Avenue Labs maintains an active research
-            practice exploring where Claude-native intelligence will go next.
+            practice exploring where applied AI goes next.
             These are not products — they are directions.
           </p>
         </div>
@@ -587,7 +597,7 @@ function Footer() {
       padding: '2.5rem',
       textAlign: 'center',
     }}>
-      <img src={logoUrl} alt="Avenue Labs" style={{ height: 38, marginBottom: '1rem' }} />
+      <img src={logoUrl} alt="Avenue Labs" style={{ height: 38, display: 'block', margin: '0 auto 1rem' }} />
       <p style={{
         color: MUTED,
         fontSize: '0.72rem',
@@ -609,8 +619,8 @@ export default function App() {
       <main>
         <Hero />
         <Methodology />
-        <StatBand />
-        <ClaudeEducation />
+        <SelectedWork />
+        <Founder />
         <Horizon />
       </main>
       <Footer />

@@ -1,16 +1,28 @@
-# React + Vite
+# avenue-labs-site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Marketing site for Avenue Labs, live at https://avenuelabs.ai.
 
-Currently, two official plugins are available:
+React 19 + Vite 8 + React Router, Tailwind v4 (components use inline style objects; see `CLAUDE.md`). Two routes: `/` (`src/App.jsx`) and `/contact` (`src/Contact.jsx`, Web3Forms + reCAPTCHA v3).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run locally
 
-## React Compiler
+```bash
+npm install
+cp .env.example .env   # then fill in the two keys
+npm run dev            # http://localhost:5173
+npm run build          # production build in dist/
+npm run preview        # serve dist/ locally
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Environment variables
 
-## Expanding the ESLint configuration
+| Name | Used by | Notes |
+|---|---|---|
+| `VITE_WEB3FORMS_KEY` | contact form | Web3Forms access key |
+| `VITE_RECAPTCHA_SITE_KEY` | contact form | reCAPTCHA v3 site key (public) |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Vite bakes `VITE_*` values into the bundle at build time, so they must also be set in the Cloudflare build settings.
+
+## Deploy
+
+See [`DEPLOY.md`](DEPLOY.md).
